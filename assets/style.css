@@ -1,0 +1,149 @@
+/* Personal Job Agent visual system */
+:root {
+  --pja-navy: #153a5b;
+  --pja-blue: #246b8e;
+  --pja-sage: #b8c9a8;
+  --pja-cream: #f5f1e8;
+  --pja-ink: #183042;
+}
+
+[data-testid="stAppViewContainer"] {
+  background: linear-gradient(145deg, #f8faf9 0%, #eef4f2 100%);
+}
+
+[data-testid="stMainBlockContainer"] {
+  max-width: 1440px;
+  padding-top: 2.25rem;
+  padding-bottom: 4rem;
+}
+
+[data-testid="stHeader"] {
+  background: transparent;
+}
+
+[data-testid="stSidebar"] {
+  background: var(--pja-navy);
+  border-right: 1px solid rgba(255,255,255,.08);
+}
+
+[data-testid="stSidebar"] * {
+  color: #f7faf9;
+}
+
+[data-testid="stSidebar"] hr {
+  border-color: rgba(255,255,255,.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] {
+  margin-top: .55rem;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label {
+  padding: .55rem .7rem;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  transition: background .16s ease, border-color .16s ease;
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:hover {
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.12);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+  background: rgba(184,201,168,.18);
+  border-color: rgba(184,201,168,.44);
+}
+
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) * {
+  color: #e7f2db !important;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--pja-sage);
+  color: var(--pja-navy) !important;
+  font-weight: 800;
+  letter-spacing: .04em;
+  margin: 4px 0 10px;
+}
+
+.page-eyebrow {
+  color: #50806d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  margin-bottom: 2px;
+}
+
+h1 {
+  color: var(--pja-ink);
+  letter-spacing: -.035em;
+  font-weight: 760;
+}
+
+.section-heading {
+  color: var(--pja-ink);
+  font-size: 19px;
+  font-weight: 750;
+  margin: 4px 0 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #dfe7e3;
+}
+
+[data-testid="stMetric"] {
+  background: rgba(255,255,255,.82);
+  border: 1px solid #dde8e3;
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 8px 24px rgba(21,58,91,.06);
+}
+
+.stButton > button[kind="primary"],
+.stFormSubmitButton > button[kind="primary"] {
+  background: var(--pja-navy);
+  border-color: var(--pja-navy);
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.stButton > button[kind="primary"]:hover,
+.stFormSubmitButton > button[kind="primary"]:hover {
+  background: var(--pja-blue);
+  border-color: var(--pja-blue);
+}
+
+[data-testid="stFileUploader"] {
+  border: 1px dashed #93aaa0;
+  border-radius: 14px;
+  background: rgba(255,255,255,.55);
+  padding: 12px;
+}
+
+[data-testid="stForm"] {
+  background: rgba(255,255,255,.64);
+  border: 1px solid #e0e9e5;
+  border-radius: 16px;
+  padding: 1.15rem 1.25rem;
+}
+
+[data-testid="stDataEditor"] {
+  border: 1px solid #dfe8e4;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255,255,255,.84);
+}
+
+@media (max-width: 760px) {
+  [data-testid="stMainBlockContainer"] {
+    padding: 1.25rem 1rem 2.5rem;
+  }
+
+  [data-testid="stMetric"] {
+    padding: 12px;
+  }
+}
